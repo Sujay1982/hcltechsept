@@ -1,2 +1,3 @@
 This is FileC
 change in FileC
+add fot git
