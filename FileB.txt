@@ -1,1 +1,2 @@
 This is FileB
+2nd change in file B
